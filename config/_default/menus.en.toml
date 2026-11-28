@@ -9,8 +9,8 @@
   weight = 20
 
 [[main]]
-  name = "Speakers"
-  pageRef = "/speakers/"
+  name = "Program"
+  pageRef = "/program/"
   weight = 25
 
 [[main]]

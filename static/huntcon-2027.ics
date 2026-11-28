@@ -22,16 +22,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:huntcon-2027@huntcon.fr
-DTSTAMP:20260808T000000Z
+DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Paris:20270304T083000
-DTEND;TZID=Europe/Paris:20270305T173000
+DTEND;TZID=Europe/Paris:20270305T171500
 SUMMARY:HUNTCON 2027 — European Threat Hunting Conference
 LOCATION:SENSE (formerly EDENN)\, 1884 Boulevard de La Défense\, 92000 Nan
  terre\, France
 URL:https://huntcon.fr/
 DESCRIPTION:The first European conference dedicated exclusively to Threat H
  unting. A two-day\, in-person event at SENSE (formerly EDENN\, Schneider E
- lectric HQ)\, La Défense\, Paris. Day 1: conference sessions. Day 2: roun
- d tables. Registration is mandatory — https://huntcon.fr/registration/
+ lectric HQ)\, La Défense\, Paris. Talks and round tables on both days. Pr
+ ogram: https://huntcon.fr/program/ — Registration is mandatory: https://
+ huntcon.fr/registration/
 END:VEVENT
 END:VCALENDAR

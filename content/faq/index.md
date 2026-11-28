@@ -48,13 +48,13 @@ All round tables are held in English to accommodate participants from across Eur
 Talks come in two formats: a 30-minute slot (including 5 minutes for Q&A) or a 1-hour slot (including 10 minutes for Q&A). Speakers choose their preferred format when submitting.
 
 **How do the round tables work?**
-Each round table is a 45-minute session led by an animator with prepared questions. During registration, you select the topics you'd like to contribute to. For each topic, 5 candidates are chosen from the registrants to go on stage and share insights with the audience.
+Each round table is a 45-minute slot (including a few minutes for panelists to get on stage), led by an animator with prepared questions. During registration, you select the topics you'd like to contribute to. For each topic, 5 candidates are chosen from the registrants to go on stage and share insights with the audience.
 
 **Can I be both a speaker and a round table participant?**
 Yes, these roles are cumulative.
 
 **Will talks be recorded or shared?**
-Conference sessions may be recorded (focusing on the speaker and slides). We will communicate in advance whether recordings will be published. Presentation slides will be published on the website after the event, unless the speaker explicitly requests otherwise.
+Talks are not recorded or streamed. Presentation slides will be published on the website after the event, unless the speaker explicitly requests otherwise.
 
 **Are round table discussions recorded?**
 No. Round tables are held under the Chatham House Rule — content shared during the discussions must not be attributed to any individual or organization. An anonymized summary of each round table will be published on the website after the event.
@@ -79,7 +79,7 @@ Yes. The venue is fully wheelchair accessible, including entrances, conference r
 No formal dress code. Business casual or whatever you're comfortable in.
 
 **Should I bring a laptop?**
-It's not required. Day 1 is presentation-focused, and Day 2 round tables are discussion-based. Bring one if you like to take notes.
+It's not required. Both days mix presentations and discussion-based round tables. Bring one if you like to take notes.
 
 ---
 
@@ -89,10 +89,10 @@ It's not required. Day 1 is presentation-focused, and Day 2 round tables are dis
 Use the [registration form](/registration/). If you are exhibiting, select the Exhibitor role when registering. You will receive a confirmation email.
 
 **How do I submit a talk?**
-Use the [Call for Papers](/cfp/) form. Submissions must include a PDF of your presentation.
+The [Call for Papers](/cfp/) for HUNTCON 2027 is now closed. Selected talks are listed on the [Program](/program/) page.
 
-**When is the CFP deadline?**
-Submissions must be received by **1 November 2026 at midnight CET**.
+**When was the CFP deadline?**
+The Call for Papers closed on **1 November 2026 at midnight CET**.
 
 **Who reviews the submissions?**
 Submissions are reviewed by a panel of experienced threat hunting practitioners.

@@ -35,8 +35,8 @@
   (function () {
     var el = document.getElementById("huntcon-countdown");
     if (!el) return;
-    // Conference runs 4–5 March 2027, starting 09:00 CET (UTC+1).
-    var start = Date.parse("2027-03-04T09:00:00+01:00");
+    // Conference runs 4–5 March 2027, starting with the 08:30 CET (UTC+1) kickoff.
+    var start = Date.parse("2027-03-04T08:30:00+01:00");
     var end = Date.parse("2027-03-05T23:59:59+01:00");
     // Count whole calendar days (local midnight to the event's start date) so the
     // number only ticks over at midnight rather than depending on the hour of day.

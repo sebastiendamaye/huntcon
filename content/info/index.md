@@ -16,7 +16,7 @@ While there are hundreds of renowned cybersecurity conferences worldwide — suc
 
 The event is designed for up to **110 attendees** representing major companies, cybersecurity vendors, consulting firms, and industry experts.
 
-The conference and presentations are all held in **English** to accommodate attendees from across all Europe. Round tables will all be held in **English**.
+All talks and round tables are held in **English** to accommodate attendees from across Europe.
 
 ---
 
@@ -40,108 +40,11 @@ This very first edition of HUNTCON is organized by [**Sébastien Damaye**](https
 
 ## Program
 
-The conference is structured around two complementary days. Attendance is free but registration is mandatory for all participants, whether you are an attendee, a speaker, a round table participant, or an exhibitor. These roles are not exclusive — you can be both a speaker and a round table participant, and exhibitors should also register using the form and select the Exhibitor role. [Register here](/registration/).
+Talks and round tables are spread over both days. The full two-day schedule, the speakers, and the round table topics are available on the [**Program**](/program/) page.
+
+Attendance is free but registration is mandatory for all participants, whether you are an attendee, a speaker, a round table participant, or an exhibitor. These roles are not exclusive — you can be both a speaker and a round table participant, and exhibitors should also register using the form and select the Exhibitor role. [Register here](/registration/).
 
 Food (buffet) and coffee breaks will be provided throughout the event.
-
-### Day 1 — Conference Sessions
-
-Keynote presentations, technical talks, case studies, demonstrations, and experience-sharing sessions delivered by threat hunting teams, industry experts, and technology partners. Talks come in two formats: a 30-minute slot (including 5 minutes for Q&A) or a 1-hour slot (including 10 minutes for Q&A). Presentation slides will be published on the website after the event (unless the speaker explicitly requests otherwise). Interested in presenting? [Submit a talk](/cfp/).
-
-| Time | Session |
-|------|---------|
-| 08:30 - 09:00 | Opening Remarks |
-| 09:00 - 10:00 | Conference Talks |
-| 10:00 - 10:30 | ☕ Coffee Break |
-| 10:30 - 12:30 | Conference Talks |
-| 12:30 - 14:00 | 🍴 Lunch |
-| 14:00 - 15:00 | Conference Talks |
-| 15:00 - 15:30 | ☕ Coffee Break |
-| 15:30 - 16:30 | Conference Talks |
-| 16:30 - 18:00 | [Exhibitor Booth Demos](/exhibitors/) |
-| 18:00 - 19:00 | Networking |
-
-*Each talk block holds either one 1-hour talk or two 30-minute talks. The final lineup and exact timings will be published once the selection board has chosen the talks.*
-
-### Day 2 — Round Tables
-
-Each round table is a 45-minute session led by an animator with prepared questions. During [registration](/registration/), select the round tables you'd like to contribute to. For each topic, 5 candidates will be chosen from the registrants to go on stage and share their experience and insights with the audience. Topics are listed in the Round Table Topics section.
-
-All round tables are held under the [**Chatham House Rule**](https://www.chathamhouse.org/about-us/chatham-house-rule): participants are free to use the information shared, but may not reveal the identity or affiliation of any speaker or participant. This encourages open and honest discussion. An anonymized summary of each round table will be published on the website after the event.
-
-| Time | Session |
-|------|---------|
-| 08:30 - 09:00 | Welcome & Day 2 Overview |
-| 09:00 - 10:00 | Round Table #1 – Threat Hunting Frameworks & Maturity Models |
-| 10:00 - 10:30 | ☕ Coffee Break |
-| 10:30 - 11:30 | Round Table #2 – AI & Agentic Threat Hunting |
-| 11:30 - 12:30 | Round Table #3 – Telemetry Strategy & Data Quality |
-| 12:30 - 14:00 | 🍴 Lunch |
-| 14:00 - 15:00 | Round Table #4 – Measuring Threat Hunting Value |
-| 15:00 - 15:30 | ☕ Coffee Break |
-| 15:30 - 16:30 | Round Table #5 – Building and Scaling a Hunting Team |
-| 16:30 - 17:30 | Closing Panel: Key Takeaways from All Round Tables |
-| 17:30 | Closing Remarks |
-
----
-
-## Round Table Topics
-
-### 1. Threat Hunting Frameworks & Maturity Models
-
-*"How do we organize, measure, and scale threat hunting?"*
-
-Discussion points:
-- Framework adoption (PEAK, Sqrrl, TaHiTI, custom)
-- Maturity assessment & benchmarking
-- Operating models & team structure
-- Success metrics & KPIs
-- Future framework evolution
-
-### 2. AI & Agentic Threat Hunting
-
-*"How are AI systems changing the threat hunting workflow?"*
-
-Discussion points:
-- Current AI use cases
-- Vibe hunting
-- Human vs agent responsibilities
-- Trust, validation & oversight
-- Adoption challenges & risks
-- The future threat hunter
-
-### 3. Telemetry Strategy & Data Quality
-
-*"Are we hunting with the right data?"*
-
-Discussion points:
-- EDR vs NDR vs SIEM
-- DNS visibility
-- Identity telemetry
-- Data quality
-- Cost vs visibility
-
-### 4. Measuring Threat Hunting Value
-
-*"How do we prove hunting is worth the investment?"*
-
-Discussion points:
-- KPIs / metrics
-- Detections generated
-- Incidents prevented
-- Executive reporting
-- ROI
-
-### 5. Building and Scaling a Hunting Team
-
-*"People, skills, operating models, and culture."*
-
-Discussion points:
-- Dedicated hunters vs rotating analysts
-- Skill development
-- Red/Purple/Hunt collaboration
-- Threat hunting career paths
-- Offshore/onshore models
 
 ---
 

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="Speaker photo placeholder">
+  <rect width="300" height="300" fill="#334155"/>
+  <circle cx="150" cy="118" r="56" fill="#64748b"/>
+  <path d="M50 300c0-62 45-104 100-104s100 42 100 104z" fill="#64748b"/>
+</svg>
