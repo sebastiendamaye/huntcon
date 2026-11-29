@@ -9,7 +9,7 @@ aliases:
 HUNTCON 2027 runs over two days, **4–5 March 2027**, mixing conference talks and round tables on both days. Attendance is free, but [registration](/registration/) is mandatory for all participants.
 
 - **Talks** come in two formats: a 30-minute slot (including 5 minutes for Q&A) or a 1-hour slot (including 10 minutes for Q&A). Presentation slides will be published on the website after the event (unless the speaker explicitly requests otherwise).
-- **Round tables** are 45-minute slots, including a few minutes for panelists to get on stage. Each one is led by an animator with prepared questions, with 5 participants selected from the registrants. All round tables are held under the [**Chatham House Rule**](https://www.chathamhouse.org/about-us/chatham-house-rule): participants are free to use the information shared, but may not reveal the identity or affiliation of any speaker or participant. An anonymized summary of each round table will be published on the website after the event.
+- **Round tables** are 40-minute slots, including a few minutes for panelists to get on stage. Each one is led by an animator with prepared questions, with 5 participants selected from the registrants. All round tables are held under the [**Chatham House Rule**](https://www.chathamhouse.org/about-us/chatham-house-rule): participants are free to use the information shared, but may not reveal the identity or affiliation of any speaker or participant. An anonymized summary of each round table will be published on the website after the event.
 
 Food (buffet) and coffee breaks will be provided throughout the event.
 
@@ -21,36 +21,38 @@ Food (buffet) and coffee breaks will be provided throughout the event.
 
 | Time | Session |
 |------|---------|
-| 08:30 - 09:00 | 🚀 Kickoff |
-| 09:00 - 10:00 | 🎤 [Nobody Changes the Defaults: Hunting Offensive Tooling by Its Factory Settings](#talk-hexastrike) — Hexastrike (1 h) |
-| 10:00 - 10:30 | 🎤 [Threat Hunting with PEAK M-ATH: Detecting Malicious Punycode-Encoded Internal Domain Names](#talk-sanofi) — Sanofi (30 min) |
-| 10:30 - 11:00 | ☕ Coffee Break |
-| 11:00 - 12:00 | 🎤 [PHP2Shell: A Threat Hunter’s Blueprint for Navigating the Chaos](#talk-akamai) — Akamai (1 h) |
-| 12:00 - 12:45 | 💬 [Round Table #1 – Threat Hunting Frameworks & Maturity Models](#roundtable-1) |
-| 12:45 - 14:30 | 🍴 Lunch & [Exhibitor Hall](/exhibitors/) |
-| 14:30 - 15:30 | 🎤 [The AI Hunting Factory](#talk-equans) — Equans (1 h) |
-| 15:30 - 16:00 | 🎤 [Who Authorized This Tool Call?](#talk-metanext) — Metanext (30 min) |
-| 16:00 - 16:30 | ☕ Coffee Break |
-| 16:30 - 17:15 | 💬 [Round Table #2 – AI & Agentic Threat Hunting](#roundtable-2) |
-| 17:15 - 18:30 | 🥂 Networking |
+| 08:15 - 08:45 | 🪪 Doors Open & Registration |
+| 08:45 - 09:20 | 🚀 Kickoff & Opening Keynote |
+| 09:20 - 10:20 | 🎤 [Nobody Changes the Defaults: Hunting Offensive Tooling by Its Factory Settings](#talk-hexastrike) — Hexastrike (1 h) |
+| 10:20 - 10:50 | 🎤 [Threat Hunting with PEAK M-ATH: Detecting Malicious Punycode-Encoded Internal Domain Names](#talk-sanofi) — Sanofi (30 min) |
+| 10:50 - 11:20 | ☕ Coffee Break |
+| 11:20 - 12:20 | 🎤 [PHP2Shell: A Threat Hunter’s Blueprint for Navigating the Chaos](#talk-akamai) — Akamai (1 h) |
+| 12:20 - 13:00 | 💬 [Round Table #1 – Threat Hunting Frameworks & Maturity Models](#roundtable-1) |
+| 13:00 - 14:45 | 🍴 Lunch & [Exhibitor Hall](/exhibitors/) |
+| 14:45 - 15:45 | 🎤 [The AI Hunting Factory](#talk-equans) — Equans (1 h) |
+| 15:45 - 16:15 | 🎤 [Who Authorized This Tool Call?](#talk-metanext) — Metanext (30 min) |
+| 16:15 - 16:45 | ☕ Coffee Break |
+| 16:45 - 17:25 | 💬 [Round Table #2 – AI & Agentic Threat Hunting](#roundtable-2) |
+| 17:25 - 18:30 | 🥂 Networking |
 
 ### Day 2 — Friday 5 March
 
 | Time | Session |
 |------|---------|
-| 08:30 - 08:45 | Welcome & Day 2 Overview |
-| 08:45 - 09:45 | 🎤 [Mozilla/5.0 (Compatible; TotallyLegit): Turning User Agents into a Hunting Opportunity in Cloud Attacks](#talk-proofpoint) — Proofpoint (1 h) |
-| 09:45 - 10:15 | 🎤 [Threat Hunting Leveraging macOS Endpoint Security](#talk-jamf) — Jamf (30 min) |
-| 10:15 - 10:45 | ☕ Coffee Break |
-| 10:45 - 11:30 | 💬 [Round Table #3 – Telemetry Strategy & Data Quality](#roundtable-3) |
-| 11:30 - 12:00 | 🎤 [No Macros Needed: Hunting Office Attacks from Commodity Loaders to APT28](#talk-trellix) — Trellix (30 min) |
-| 12:00 - 12:30 | 🎤 [Most Hunts Shouldn’t Become Detections: The GATES Method, Tested on 350 Real Rules](#talk-nebulock) — Nebulock (30 min) |
-| 12:30 - 13:15 | 🍴 Lunch |
-| 13:15 - 14:15 | 🎤 [When node.exe Is Everywhere: From EDR Noise to Model-Assisted Threat Hunting](#talk-schneider-electric) — Schneider Electric (1 h) |
-| 14:15 - 15:00 | 💬 [Round Table #4 – Measuring Threat Hunting Value](#roundtable-4) |
-| 15:00 - 15:30 | ☕ Coffee Break |
-| 15:30 - 16:00 | 🎤 [Hunting at Machine Speed, with Humans on the Loop](#talk-elastic) — Elastic (30 min) |
-| 16:00 - 16:45 | 💬 [Round Table #5 – Building and Scaling a Hunting Team](#roundtable-5) |
+| 08:15 - 08:45 | 🪪 Doors Open & Registration |
+| 08:45 - 09:00 | 🌅 Day 2 Opening |
+| 09:00 - 10:00 | 🎤 [Mozilla/5.0 (Compatible; TotallyLegit): Turning User Agents into a Hunting Opportunity in Cloud Attacks](#talk-proofpoint) — Proofpoint (1 h) |
+| 10:00 - 10:30 | 🎤 [Threat Hunting Leveraging macOS Endpoint Security](#talk-jamf) — Jamf (30 min) |
+| 10:30 - 11:00 | ☕ Coffee Break |
+| 11:00 - 11:40 | 💬 [Round Table #3 – Telemetry Strategy & Data Quality](#roundtable-3) |
+| 11:40 - 12:10 | 🎤 [No Macros Needed: Hunting Office Attacks from Commodity Loaders to APT28](#talk-trellix) — Trellix (30 min) |
+| 12:10 - 12:40 | 🎤 [Most Hunts Shouldn’t Become Detections: The GATES Method, Tested on 350 Real Rules](#talk-nebulock) — Nebulock (30 min) |
+| 12:40 - 13:25 | 🍴 Lunch |
+| 13:25 - 14:25 | 🎤 [When node.exe Is Everywhere: From EDR Noise to Model-Assisted Threat Hunting](#talk-schneider-electric) — Schneider Electric (1 h) |
+| 14:25 - 15:05 | 💬 [Round Table #4 – Measuring Threat Hunting Value](#roundtable-4) |
+| 15:05 - 15:35 | ☕ Coffee Break |
+| 15:35 - 16:05 | 🎤 [Hunting at Machine Speed, with Humans on the Loop](#talk-elastic) — Elastic (30 min) |
+| 16:05 - 16:45 | 💬 [Round Table #5 – Building and Scaling a Hunting Team](#roundtable-5) |
 | 16:45 - 17:15 | Closing Remarks |
 
 *🎤 Talk · 💬 Round table. Click a session title for its abstract or discussion topics. Exact timings may still be adjusted.*
@@ -65,7 +67,7 @@ Food (buffet) and coffee breaks will be provided throughout the event.
 
 #### Nobody Changes the Defaults: Hunting Offensive Tooling by Its Factory Settings {#talk-hexastrike}
 
-*09:00–10:00 · 1-hour talk*
+*09:20–10:20 · 1-hour talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/mauricefielenbach/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/maurice-fielenbach.webp" alt="Maurice Fielenbach" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Maurice Fielenbach</span><span style="font-size:0.875rem; opacity:0.75;">Hexastrike</span></span></a>
@@ -88,7 +90,7 @@ Attendees will leave with a practical method for detecting adversaries who rely 
 
 #### Threat Hunting with PEAK M-ATH: Detecting Malicious Punycode-Encoded Internal Domain Names {#talk-sanofi}
 
-*10:00–10:30 · 30-minute talk*
+*10:20–10:50 · 30-minute talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/jeanmarcalbert/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/jean-marc-albert.webp" alt="Jean-Marc Albert" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Jean-Marc Albert</span><span style="font-size:0.875rem; opacity:0.75;">Sanofi</span></span></a>
@@ -118,7 +120,7 @@ Attendees will leave with working queries, scoring logic, and practical steps to
 
 #### PHP2Shell: A Threat Hunter’s Blueprint for Navigating the Chaos {#talk-akamai}
 
-*11:00–12:00 · 1-hour talk*
+*11:20–12:20 · 1-hour talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/abdeslam-bella-25b9ab101/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/abdeslam-bella.webp" alt="Abdeslam Bella" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Abdeslam Bella</span><span style="font-size:0.875rem; opacity:0.75;">Akamai</span></span></a>
@@ -143,7 +145,7 @@ First, we will explore how to effectively scout open-source repositories and adv
 
 #### The AI Hunting Factory {#talk-equans}
 
-*14:30–15:30 · 1-hour talk*
+*14:45–15:45 · 1-hour talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/maximelarrieu/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/maxime-larrieu.webp" alt="Maxime Larrieu" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Maxime Larrieu</span><span style="font-size:0.875rem; opacity:0.75;">Equans</span></span></a>
@@ -163,7 +165,7 @@ Discover how Equans is making threat hunting more scalable and repeatable with A
 
 #### Who Authorized This Tool Call? {#talk-metanext}
 
-*15:30–16:00 · 30-minute talk*
+*15:45–16:15 · 30-minute talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/badre-bousalem/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/badre-bousalem.webp" alt="Badre Bousalem" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Badre Bousalem</span><span style="font-size:0.875rem; opacity:0.75;">Metanext</span></span></a>
@@ -184,7 +186,7 @@ This talk explores how threat hunters can identify unauthorized actions across A
 
 #### Mozilla/5.0 (Compatible; TotallyLegit): Turning User Agents into a Hunting Opportunity in Cloud Attacks {#talk-proofpoint}
 
-*08:45–09:45 · 1-hour talk*
+*09:00–10:00 · 1-hour talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/rachel-r-6426b917a/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/rachel-rabin.webp" alt="Rachel Rabin" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Rachel Rabin</span><span style="font-size:0.875rem; opacity:0.75;">Proofpoint</span></span></a>
@@ -212,7 +214,7 @@ Attendees will leave with a practical framework for turning User Agent data into
 
 #### Threat Hunting Leveraging macOS Endpoint Security {#talk-jamf}
 
-*09:45–10:15 · 30-minute talk*
+*10:00–10:30 · 30-minute talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/thspclb/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/matteo-bolognini.webp" alt="Matteo Bolognini" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Matteo Bolognini</span><span style="font-size:0.875rem; opacity:0.75;">Jamf</span></span></a>
@@ -238,7 +240,7 @@ Attendees leave with a repeatable workflow: capture, visualize, hypothesize, cod
 
 #### No Macros Needed: Hunting Office Attacks from Commodity Loaders to APT28 {#talk-trellix}
 
-*11:30–12:00 · 30-minute talk*
+*11:40–12:10 · 30-minute talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/phd-phuc/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/duy-phuc-pham.webp" alt="Duy Phuc Pham" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Duy Phuc Pham</span><span style="font-size:0.875rem; opacity:0.75;">Trellix</span></span></a>
@@ -261,7 +263,7 @@ You'll leave with hunt ideas that catch Office document attacks with or without 
 
 #### Most Hunts Shouldn’t Become Detections: The GATES Method, Tested on 350 Real Rules {#talk-nebulock}
 
-*12:00–12:30 · 30-minute talk*
+*12:10–12:40 · 30-minute talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/sydneymarrone/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/sydney-marrone.webp" alt="Sydney Marrone" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Sydney Marrone</span><span style="font-size:0.875rem; opacity:0.75;">Nebulock</span></span></a>
@@ -288,7 +290,7 @@ In this talk, we'll break down the five gates, share what we learned, and walk t
 
 #### When node.exe Is Everywhere: From EDR Noise to Model-Assisted Threat Hunting {#talk-schneider-electric}
 
-*13:15–14:15 · 1-hour talk*
+*13:25–14:25 · 1-hour talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/sebastiendamaye/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/sebastien-damaye.webp" alt="Sebastien Damaye" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Sebastien Damaye</span><span style="font-size:0.875rem; opacity:0.75;">Schneider Electric</span></span></a>
@@ -314,7 +316,7 @@ Attendees will leave with a reusable methodology for investigating legitimate du
 
 #### Hunting at Machine Speed, with Humans on the Loop {#talk-elastic}
 
-*15:30–16:00 · 30-minute talk*
+*15:35–16:05 · 30-minute talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
 <a href="https://www.linkedin.com/in/yannick-fhima-phd-b16455/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/yannick-fhima.webp" alt="Yannick Fhima" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Yannick Fhima</span><span style="font-size:0.875rem; opacity:0.75;">Elastic</span></span></a>
