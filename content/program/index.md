@@ -22,16 +22,16 @@ Food (buffet) and coffee breaks will be provided throughout the event.
 | Time | Session |
 |------|---------|
 | 08:30 - 09:00 | 🚀 Kickoff |
-| 09:00 - 10:00 | [Nobody Changes the Defaults: Hunting Offensive Tooling by Its Factory Settings](#talk-hexastrike) — Hexastrike (1 h) |
-| 10:00 - 10:30 | [Threat Hunting with PEAK M-ATH: Detecting Malicious Punycode-Encoded Internal Domain Names](#talk-sanofi) — Sanofi (30 min) |
+| 09:00 - 10:00 | 🎤 [Nobody Changes the Defaults: Hunting Offensive Tooling by Its Factory Settings](#talk-hexastrike) — Hexastrike (1 h) |
+| 10:00 - 10:30 | 🎤 [Threat Hunting with PEAK M-ATH: Detecting Malicious Punycode-Encoded Internal Domain Names](#talk-sanofi) — Sanofi (30 min) |
 | 10:30 - 11:00 | ☕ Coffee Break |
-| 11:00 - 12:00 | [PHP2Shell: A Threat Hunter’s Blueprint for Navigating the Chaos](#talk-akamai) — Akamai (1 h) |
-| 12:00 - 12:45 | Round Table #1 – Threat Hunting Frameworks & Maturity Models |
+| 11:00 - 12:00 | 🎤 [PHP2Shell: A Threat Hunter’s Blueprint for Navigating the Chaos](#talk-akamai) — Akamai (1 h) |
+| 12:00 - 12:45 | 💬 [Round Table #1 – Threat Hunting Frameworks & Maturity Models](#roundtable-1) |
 | 12:45 - 14:30 | 🍴 Lunch & [Exhibitor Hall](/exhibitors/) |
-| 14:30 - 15:30 | [The AI Hunting Factory](#talk-equans) — Equans (1 h) |
-| 15:30 - 16:00 | [Who Authorized This Tool Call?](#talk-metanext) — Metanext (30 min) |
+| 14:30 - 15:30 | 🎤 [The AI Hunting Factory](#talk-equans) — Equans (1 h) |
+| 15:30 - 16:00 | 🎤 [Who Authorized This Tool Call?](#talk-metanext) — Metanext (30 min) |
 | 16:00 - 16:30 | ☕ Coffee Break |
-| 16:30 - 17:15 | Round Table #2 – AI & Agentic Threat Hunting |
+| 16:30 - 17:15 | 💬 [Round Table #2 – AI & Agentic Threat Hunting](#roundtable-2) |
 | 17:15 - 18:30 | 🥂 Networking |
 
 ### Day 2 — Friday 5 March
@@ -39,21 +39,21 @@ Food (buffet) and coffee breaks will be provided throughout the event.
 | Time | Session |
 |------|---------|
 | 08:30 - 08:45 | Welcome & Day 2 Overview |
-| 08:45 - 09:45 | [Mozilla/5.0 (Compatible; TotallyLegit): Turning User Agents into a Hunting Opportunity in Cloud Attacks](#talk-proofpoint) — Proofpoint (1 h) |
-| 09:45 - 10:15 | [Threat Hunting Leveraging macOS Endpoint Security](#talk-jamf) — Jamf (30 min) |
+| 08:45 - 09:45 | 🎤 [Mozilla/5.0 (Compatible; TotallyLegit): Turning User Agents into a Hunting Opportunity in Cloud Attacks](#talk-proofpoint) — Proofpoint (1 h) |
+| 09:45 - 10:15 | 🎤 [Threat Hunting Leveraging macOS Endpoint Security](#talk-jamf) — Jamf (30 min) |
 | 10:15 - 10:45 | ☕ Coffee Break |
-| 10:45 - 11:30 | Round Table #3 – Telemetry Strategy & Data Quality |
-| 11:30 - 12:00 | [No Macros Needed: Hunting Office Attacks from Commodity Loaders to APT28](#talk-trellix) — Trellix (30 min) |
-| 12:00 - 12:30 | [Most Hunts Shouldn’t Become Detections: The GATES Method, Tested on 350 Real Rules](#talk-nebulock) — Nebulock (30 min) |
+| 10:45 - 11:30 | 💬 [Round Table #3 – Telemetry Strategy & Data Quality](#roundtable-3) |
+| 11:30 - 12:00 | 🎤 [No Macros Needed: Hunting Office Attacks from Commodity Loaders to APT28](#talk-trellix) — Trellix (30 min) |
+| 12:00 - 12:30 | 🎤 [Most Hunts Shouldn’t Become Detections: The GATES Method, Tested on 350 Real Rules](#talk-nebulock) — Nebulock (30 min) |
 | 12:30 - 13:15 | 🍴 Lunch |
-| 13:15 - 14:15 | [When node.exe Is Everywhere: From EDR Noise to Model-Assisted Threat Hunting](#talk-schneider-electric) — Schneider Electric (1 h) |
-| 14:15 - 15:00 | Round Table #4 – Measuring Threat Hunting Value |
+| 13:15 - 14:15 | 🎤 [When node.exe Is Everywhere: From EDR Noise to Model-Assisted Threat Hunting](#talk-schneider-electric) — Schneider Electric (1 h) |
+| 14:15 - 15:00 | 💬 [Round Table #4 – Measuring Threat Hunting Value](#roundtable-4) |
 | 15:00 - 15:30 | ☕ Coffee Break |
-| 15:30 - 16:00 | [Hunting at Machine Speed, with Humans on the Loop](#talk-elastic) — Elastic (30 min) |
-| 16:00 - 16:45 | Round Table #5 – Building and Scaling a Hunting Team |
+| 15:30 - 16:00 | 🎤 [Hunting at Machine Speed, with Humans on the Loop](#talk-elastic) — Elastic (30 min) |
+| 16:00 - 16:45 | 💬 [Round Table #5 – Building and Scaling a Hunting Team](#roundtable-5) |
 | 16:45 - 17:15 | Closing Remarks |
 
-*Click a talk title to read its abstract. Exact timings may still be adjusted.*
+*🎤 Talk · 💬 Round table. Click a session title for its abstract or discussion topics. Exact timings may still be adjusted.*
 
 ---
 
@@ -65,11 +65,11 @@ Food (buffet) and coffee breaks will be provided throughout the event.
 
 #### Nobody Changes the Defaults: Hunting Offensive Tooling by Its Factory Settings {#talk-hexastrike}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/mauricefielenbach/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/maurice-fielenbach.webp" alt="Maurice Fielenbach" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Maurice Fielenbach</span></a>
-</div>
+*09:00–10:00 · 1-hour talk*
 
-*Hexastrike · 09:00–10:00 · 1-hour talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/mauricefielenbach/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/maurice-fielenbach.webp" alt="Maurice Fielenbach" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Maurice Fielenbach</span><span style="font-size:0.875rem; opacity:0.75;">Hexastrike</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -88,11 +88,11 @@ Attendees will leave with a practical method for detecting adversaries who rely 
 
 #### Threat Hunting with PEAK M-ATH: Detecting Malicious Punycode-Encoded Internal Domain Names {#talk-sanofi}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/jeanmarcalbert/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/jean-marc-albert.webp" alt="Jean-Marc Albert" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Jean-Marc Albert</span></a>
-</div>
+*10:00–10:30 · 30-minute talk*
 
-*Sanofi · 10:00–10:30 · 30-minute talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/jeanmarcalbert/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/jean-marc-albert.webp" alt="Jean-Marc Albert" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Jean-Marc Albert</span><span style="font-size:0.875rem; opacity:0.75;">Sanofi</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -118,11 +118,11 @@ Attendees will leave with working queries, scoring logic, and practical steps to
 
 #### PHP2Shell: A Threat Hunter’s Blueprint for Navigating the Chaos {#talk-akamai}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/abdeslam-bella-25b9ab101/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/abdeslam-bella.webp" alt="Abdeslam Bella" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Abdeslam Bella</span></a>
-</div>
+*11:00–12:00 · 1-hour talk*
 
-*Akamai · 11:00–12:00 · 1-hour talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/abdeslam-bella-25b9ab101/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/abdeslam-bella.webp" alt="Abdeslam Bella" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Abdeslam Bella</span><span style="font-size:0.875rem; opacity:0.75;">Akamai</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -143,12 +143,12 @@ First, we will explore how to effectively scout open-source repositories and adv
 
 #### The AI Hunting Factory {#talk-equans}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/maximelarrieu/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/maxime-larrieu.webp" alt="Maxime Larrieu" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Maxime Larrieu</span></a>
-<a href="https://www.linkedin.com/in/stanislas-m/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/placeholder.svg" alt="Stanislas Medrano" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Stanislas Medrano</span></a>
-</div>
+*14:30–15:30 · 1-hour talk*
 
-*Equans · 14:30–15:30 · 1-hour talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/maximelarrieu/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/maxime-larrieu.webp" alt="Maxime Larrieu" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Maxime Larrieu</span><span style="font-size:0.875rem; opacity:0.75;">Equans</span></span></a>
+<a href="https://www.linkedin.com/in/stanislas-m/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/placeholder.svg" alt="Stanislas Medrano" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Stanislas Medrano</span><span style="font-size:0.875rem; opacity:0.75;">Equans</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -163,11 +163,11 @@ Discover how Equans is making threat hunting more scalable and repeatable with A
 
 #### Who Authorized This Tool Call? {#talk-metanext}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/badre-bousalem/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/badre-bousalem.webp" alt="Badre Bousalem" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Badre Bousalem</span></a>
-</div>
+*15:30–16:00 · 30-minute talk*
 
-*Metanext · 15:30–16:00 · 30-minute talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/badre-bousalem/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/badre-bousalem.webp" alt="Badre Bousalem" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Badre Bousalem</span><span style="font-size:0.875rem; opacity:0.75;">Metanext</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -184,12 +184,12 @@ This talk explores how threat hunters can identify unauthorized actions across A
 
 #### Mozilla/5.0 (Compatible; TotallyLegit): Turning User Agents into a Hunting Opportunity in Cloud Attacks {#talk-proofpoint}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/rachel-r-6426b917a/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/rachel-rabin.webp" alt="Rachel Rabin" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Rachel Rabin</span></a>
-<a href="https://www.linkedin.com/in/dario-nisi/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/dario-nisi.webp" alt="Dario Nisi" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Dario Nisi</span></a>
-</div>
+*08:45–09:45 · 1-hour talk*
 
-*Proofpoint · 08:45–09:45 · 1-hour talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/rachel-r-6426b917a/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/rachel-rabin.webp" alt="Rachel Rabin" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Rachel Rabin</span><span style="font-size:0.875rem; opacity:0.75;">Proofpoint</span></span></a>
+<a href="https://www.linkedin.com/in/dario-nisi/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/dario-nisi.webp" alt="Dario Nisi" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Dario Nisi</span><span style="font-size:0.875rem; opacity:0.75;">Proofpoint</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -212,12 +212,12 @@ Attendees will leave with a practical framework for turning User Agent data into
 
 #### Threat Hunting Leveraging macOS Endpoint Security {#talk-jamf}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/thspclb/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/matteo-bolognini.webp" alt="Matteo Bolognini" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Matteo Bolognini</span></a>
-<a href="https://www.linkedin.com/in/thijs-xhaflaire-290b63a5/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/thijs-xhaflaire.webp" alt="Thijs Xhaflaire" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Thijs Xhaflaire</span></a>
-</div>
+*09:45–10:15 · 30-minute talk*
 
-*Jamf · 09:45–10:15 · 30-minute talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/thspclb/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/matteo-bolognini.webp" alt="Matteo Bolognini" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Matteo Bolognini</span><span style="font-size:0.875rem; opacity:0.75;">Jamf</span></span></a>
+<a href="https://www.linkedin.com/in/thijs-xhaflaire-290b63a5/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/thijs-xhaflaire.webp" alt="Thijs Xhaflaire" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Thijs Xhaflaire</span><span style="font-size:0.875rem; opacity:0.75;">Jamf</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -238,11 +238,11 @@ Attendees leave with a repeatable workflow: capture, visualize, hypothesize, cod
 
 #### No Macros Needed: Hunting Office Attacks from Commodity Loaders to APT28 {#talk-trellix}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/phd-phuc/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/duy-phuc-pham.webp" alt="Duy Phuc Pham" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Duy Phuc Pham</span></a>
-</div>
+*11:30–12:00 · 30-minute talk*
 
-*Trellix · 11:30–12:00 · 30-minute talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/phd-phuc/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/duy-phuc-pham.webp" alt="Duy Phuc Pham" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Duy Phuc Pham</span><span style="font-size:0.875rem; opacity:0.75;">Trellix</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -261,11 +261,11 @@ You'll leave with hunt ideas that catch Office document attacks with or without 
 
 #### Most Hunts Shouldn’t Become Detections: The GATES Method, Tested on 350 Real Rules {#talk-nebulock}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/sydneymarrone/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/sydney-marrone.webp" alt="Sydney Marrone" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Sydney Marrone</span></a>
-</div>
+*12:00–12:30 · 30-minute talk*
 
-*Nebulock · 12:00–12:30 · 30-minute talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/sydneymarrone/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/sydney-marrone.webp" alt="Sydney Marrone" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Sydney Marrone</span><span style="font-size:0.875rem; opacity:0.75;">Nebulock</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -288,12 +288,12 @@ In this talk, we'll break down the five gates, share what we learned, and walk t
 
 #### When node.exe Is Everywhere: From EDR Noise to Model-Assisted Threat Hunting {#talk-schneider-electric}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/sebastiendamaye/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/sebastien-damaye.webp" alt="Sebastien Damaye" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Sebastien Damaye</span></a>
-<a href="https://www.linkedin.com/in/harish-tiwari-160a7bbb/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/harish-tiwari.webp" alt="Harish Tiwari" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Harish Tiwari</span></a>
-</div>
+*13:15–14:15 · 1-hour talk*
 
-*Schneider Electric · 13:15–14:15 · 1-hour talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/sebastiendamaye/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/sebastien-damaye.webp" alt="Sebastien Damaye" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Sebastien Damaye</span><span style="font-size:0.875rem; opacity:0.75;">Schneider Electric</span></span></a>
+<a href="https://www.linkedin.com/in/harish-tiwari-160a7bbb/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/harish-tiwari.webp" alt="Harish Tiwari" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Harish Tiwari</span><span style="font-size:0.875rem; opacity:0.75;">Schneider Electric</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -314,12 +314,12 @@ Attendees will leave with a reusable methodology for investigating legitimate du
 
 #### Hunting at Machine Speed, with Humans on the Loop {#talk-elastic}
 
-<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<a href="https://www.linkedin.com/in/yannick-fhima-phd-b16455/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/yannick-fhima.webp" alt="Yannick Fhima" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Yannick Fhima</span></a>
-<a href="https://www.linkedin.com/in/alexandre-zaratin/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/alexandre-zaratin.webp" alt="Alexandre Zaratin" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="font-weight:600;">Alexandre Zaratin</span></a>
-</div>
+*15:30–16:00 · 30-minute talk*
 
-*Elastic · 15:30–16:00 · 30-minute talk*
+<div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
+<a href="https://www.linkedin.com/in/yannick-fhima-phd-b16455/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/yannick-fhima.webp" alt="Yannick Fhima" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Yannick Fhima</span><span style="font-size:0.875rem; opacity:0.75;">Elastic</span></span></a>
+<a href="https://www.linkedin.com/in/alexandre-zaratin/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/alexandre-zaratin.webp" alt="Alexandre Zaratin" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Alexandre Zaratin</span><span style="font-size:0.875rem; opacity:0.75;">Elastic</span></span></a>
+</div>
 
 <details>
 <summary>Abstract</summary>
@@ -340,7 +340,7 @@ We also show where automation shortens MTTD (intel to coverage, hit to campaign)
 
 During [registration](/registration/), select the round tables you'd like to contribute to. For each topic, 5 candidates will be chosen from the registrants to go on stage and share their experience and insights with the audience.
 
-### 1. Threat Hunting Frameworks & Maturity Models
+### 1. Threat Hunting Frameworks & Maturity Models {#roundtable-1}
 
 *"How do we organize, measure, and scale threat hunting?"*
 
@@ -351,7 +351,7 @@ Discussion points:
 - Success metrics & KPIs
 - Future framework evolution
 
-### 2. AI & Agentic Threat Hunting
+### 2. AI & Agentic Threat Hunting {#roundtable-2}
 
 *"How are AI systems changing the threat hunting workflow?"*
 
@@ -363,7 +363,7 @@ Discussion points:
 - Adoption challenges & risks
 - The future threat hunter
 
-### 3. Telemetry Strategy & Data Quality
+### 3. Telemetry Strategy & Data Quality {#roundtable-3}
 
 *"Are we hunting with the right data?"*
 
@@ -374,7 +374,7 @@ Discussion points:
 - Data quality
 - Cost vs visibility
 
-### 4. Measuring Threat Hunting Value
+### 4. Measuring Threat Hunting Value {#roundtable-4}
 
 *"How do we prove hunting is worth the investment?"*
 
@@ -385,7 +385,7 @@ Discussion points:
 - Executive reporting
 - ROI
 
-### 5. Building and Scaling a Hunting Team
+### 5. Building and Scaling a Hunting Team {#roundtable-5}
 
 *"People, skills, operating models, and culture."*
 
