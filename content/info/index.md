@@ -16,7 +16,7 @@ While there are hundreds of renowned cybersecurity conferences worldwide — suc
 
 The event is designed for up to **110 attendees** representing major companies, cybersecurity vendors, consulting firms, and industry experts.
 
-All talks and round tables are held in **English** to accommodate attendees from across Europe.
+All talks and panel discussions are held in **English** to accommodate attendees from across Europe.
 
 ---
 
@@ -40,9 +40,9 @@ This very first edition of HUNTCON is organized by [**Sébastien Damaye**](https
 
 ## Program
 
-Talks and round tables are spread over both days. The full two-day schedule, the speakers, and the round table topics are available on the [**Program**](/program/) page.
+Talks and panel discussions are spread over both days. The full two-day schedule, the speakers, and the panel discussion topics are available on the [**Program**](/program/) page.
 
-Attendance is free but registration is mandatory for all participants, whether you are an attendee, a speaker, a round table participant, or an exhibitor. These roles are not exclusive — you can be both a speaker and a round table participant, and exhibitors should also register using the form and select the Exhibitor role. [Register here](/registration/).
+Attendance is free but registration is mandatory for all participants, whether you are an attendee, a speaker, a panel discussion participant, or an exhibitor. These roles are not exclusive — you can be both a speaker and a panel discussion participant, and exhibitors should also register using the form and select the Exhibitor role. [Register here](/registration/).
 
 Food (buffet) and coffee breaks will be provided throughout the event.
 

@@ -8,7 +8,7 @@ layout: "simple"
 
 HUNTCON is dedicated to providing a safe, respectful, and inclusive experience for all participants — regardless of gender, gender identity, age, sexual orientation, disability, physical appearance, race, ethnicity, nationality, or religion.
 
-This Code of Conduct applies to all attendees, speakers, sponsors, partners, and staff throughout the entire event, including conference sessions, round tables, networking activities, and any related social events.
+This Code of Conduct applies to all attendees, speakers, sponsors, partners, and staff throughout the entire event, including conference sessions, panel discussions, networking activities, and any related social events.
 
 ---
 
@@ -31,7 +31,7 @@ The following behaviors are not tolerated:
 - Offensive verbal comments related to gender, gender identity, age, sexual orientation, disability, physical appearance, race, ethnicity, nationality, or religion
 - Intimidation, stalking, or following
 - Unwelcome physical contact or sexual attention
-- Disruption of talks, round tables, or other event activities
+- Disruption of talks, panel discussions, or other event activities
 - Dishonest or fraudulent conduct
 - Any form of harassment, whether verbal, physical, or visual
 

@@ -47,11 +47,11 @@
       <label class="flex items-center gap-2 cursor-pointer">
         <input type="checkbox" name="role" value="round_table"
           class="form-checkbox" />
-        <span>Participant to a Round Table</span>
+        <span>Participant to a Panel Discussion</span>
       </label>
       <div id="topics-section" class="hidden border border-neutral-700 rounded-lg p-4 ml-6">
-        <label class="block text-sm font-medium mb-2">Round Table Topics <span class="text-red-400">*</span> <span class="text-xs text-neutral-500">(select at least one)</span></label>
-        <p class="text-sm text-neutral-400 mb-3">See the <a href="../program/#round-table-topics" class="text-cyan-400 hover:underline">Program page</a> for details on each topic.</p>
+        <label class="block text-sm font-medium mb-2">Panel Discussion Topics <span class="text-red-400">*</span> <span class="text-xs text-neutral-500">(select at least one)</span></label>
+        <p class="text-sm text-neutral-400 mb-3">See the <a href="../program/#panel-discussion-topics" class="text-cyan-400 hover:underline">Program page</a> for details on each topic.</p>
         <div class="space-y-2">
           <label class="flex items-center gap-2 cursor-pointer">
             <input type="checkbox" name="topics" value="threat_hunting_frameworks"
@@ -92,7 +92,7 @@
     <input type="checkbox" id="reg-gdpr-consent" name="gdpr_consent" value="yes" required
       class="form-checkbox mt-1 shrink-0 cursor-pointer" />
     <label for="reg-gdpr-consent" class="text-sm cursor-pointer">
-      I agree that HUNTCON may store and process the information provided in this form (name, email address, company, roles and round table topics) to manage my registration, issue my personal entry QR code and send me practical information about the event. See our <a href="/privacy/" target="_blank" class="text-cyan-400 hover:underline">Privacy Notice</a>. <span class="text-red-400">*</span>
+      I agree that HUNTCON may store and process the information provided in this form (name, email address, company, roles and panel discussion topics) to manage my registration, issue my personal entry QR code and send me practical information about the event. See our <a href="/privacy/" target="_blank" class="text-cyan-400 hover:underline">Privacy Notice</a>. <span class="text-red-400">*</span>
     </label>
   </div>
 
@@ -146,7 +146,7 @@
     if (roundTableChecked) {
       const checked = document.querySelectorAll('#topics-section input[type="checkbox"]:checked');
       if (checked.length === 0) {
-        alert('Please select at least one round table topic.');
+        alert('Please select at least one panel discussion topic.');
         return;
       }
     }

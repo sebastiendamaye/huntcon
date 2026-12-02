@@ -23,7 +23,7 @@ For any question or request about your personal data, contact **[sebastien.damay
 | Form | Data collected |
 |------|----------------|
 | **Call for Papers** | Company, first and last name and email of the primary speaker and (optionally) of a secondary speaker, talk format, presentation title, description and uploaded PDF, and a record of your consent (date, time and version of this notice) |
-| **Registration** | First and last name, email, company, role(s) at the event and round table topics of interest, and a record of your consent |
+| **Registration** | First and last name, email, company, role(s) at the event and panel discussion topics of interest, and a record of your consent |
 | **Contact** | First and last name, email, subject and message, and a record of your consent |
 
 We only collect what you enter in these forms. We do not buy or receive your data from third parties.

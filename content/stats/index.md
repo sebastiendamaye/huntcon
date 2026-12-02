@@ -31,7 +31,7 @@ sitemap:
   </div>
 
   <div>
-    <h2 class="text-2xl font-bold mb-4">Round Table Topics</h2>
+    <h2 class="text-2xl font-bold mb-4">Panel Discussion Topics</h2>
     <table class="w-full text-left border-collapse">
       <thead>
         <tr class="border-b border-neutral-700">
@@ -74,7 +74,7 @@ sitemap:
       var rolesBody = document.getElementById('roles-tbody');
       var roles = [
         { label: 'Speakers', key: 'speakers' },
-        { label: 'Round Table Participants', key: 'round_table' },
+        { label: 'Panel Discussion Participants', key: 'round_table' },
         { label: 'Exhibitors', key: 'exhibitors' }
       ];
       roles.forEach(function(role) {

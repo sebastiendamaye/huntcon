@@ -22,7 +22,7 @@ Yes, you can attend Day 1 only, Day 2 only, or both.
 The event is designed for up to 110 participants.
 
 **How many people can register from the same company?**
-Up to 3 participants per organization, including speakers, round table participants, and exhibitors.
+Up to 3 participants per organization, including speakers, panel discussion participants, and exhibitors.
 
 **Is this a recurring event?**
 This is the first edition. We intend to organize HUNTCON every year.
@@ -37,27 +37,27 @@ Threat hunting practitioners, SOC/CSIRT team members, detection engineers, cyber
 **What language are the talks in?**
 All presentations are in English to accommodate attendees from across Europe.
 
-**What about the round tables?**
-All round tables are held in English to accommodate participants from across Europe.
+**What about the panel discussions?**
+All panel discussions are held in English to accommodate participants from across Europe.
 
 ---
 
-## Talks & Round Tables
+## Talks & Panel Discussions
 
 **How long are the talks?**
 Talks come in two formats: a 30-minute slot (including 5 minutes for Q&A) or a 1-hour slot (including 10 minutes for Q&A). Speakers choose their preferred format when submitting.
 
-**How do the round tables work?**
-Each round table is a 40-minute slot (including a few minutes for panelists to get on stage), led by an animator with prepared questions. During registration, you select the topics you'd like to contribute to. For each topic, 5 candidates are chosen from the registrants to go on stage and share insights with the audience.
+**How do the panel discussions work?**
+Each panel discussion is a 40-minute slot (including a few minutes for panelists to get on stage), led by an animator with prepared questions. During registration, you select the topics you'd like to contribute to. For each topic, 5 candidates are chosen from the registrants to go on stage and share insights with the audience.
 
-**Can I be both a speaker and a round table participant?**
+**Can I be both a speaker and a panel discussion participant?**
 Yes, these roles are cumulative.
 
 **Will talks be recorded or shared?**
 Talks are not recorded or streamed. Presentation slides will be published on the website after the event, unless the speaker explicitly requests otherwise.
 
-**Are round table discussions recorded?**
-No. Round tables are held under the Chatham House Rule — content shared during the discussions must not be attributed to any individual or organization. An anonymized summary of each round table will be published on the website after the event.
+**Are panel discussions recorded?**
+No. Panel discussions are held under the Chatham House Rule — content shared during the discussions must not be attributed to any individual or organization. An anonymized summary of each panel discussion will be published on the website after the event.
 
 ---
 
@@ -79,7 +79,7 @@ Yes. The venue is fully wheelchair accessible, including entrances, conference r
 No formal dress code. Business casual or whatever you're comfortable in.
 
 **Should I bring a laptop?**
-It's not required. Both days mix presentations and discussion-based round tables. Bring one if you like to take notes.
+It's not required. Both days mix presentations and panel discussions. Bring one if you like to take notes.
 
 ---
 
