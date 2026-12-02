@@ -50,7 +50,7 @@ Food (buffet) and coffee breaks will be provided throughout the event.
 
 ## Venue
 
-**HUNTCON 2027** takes place at **SENSE** (formerly known as EDENN), the new Schneider Electric headquarters.
+**HUNTCON 2027** takes place at **SENSE**, the new Schneider Electric headquarters.
 
 **Address:**  
 1884 Boulevard de La Défense  

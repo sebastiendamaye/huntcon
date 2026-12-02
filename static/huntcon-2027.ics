@@ -26,13 +26,12 @@ DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Paris:20270304T081500
 DTEND;TZID=Europe/Paris:20270305T171500
 SUMMARY:HUNTCON 2027 — European Threat Hunting Conference
-LOCATION:SENSE (formerly EDENN)\, 1884 Boulevard de La Défense\, 92000 Nan
- terre\, France
+LOCATION:SENSE\, 1884 Boulevard de La Défense\, 92000 Nanterre\, France
 URL:https://huntcon.fr/
 DESCRIPTION:The first European conference dedicated exclusively to Threat H
- unting. A two-day\, in-person event at SENSE (formerly EDENN\, Schneider E
- lectric HQ)\, La Défense\, Paris. Talks and panel discussions on both day
- s. Program: https://huntcon.fr/program/ — Registration is mandatory: htt
- ps://huntcon.fr/registration/
+ unting. A two-day\, in-person event at SENSE\, the Schneider Electric HQ\,
+  La Défense\, Paris. Talks and panel discussions on both days. Program: h
+ ttps://huntcon.fr/program/ — Registration is mandatory: https://huntcon.
+ fr/registration/
 END:VEVENT
 END:VCALENDAR
