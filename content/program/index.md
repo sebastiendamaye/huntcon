@@ -123,7 +123,7 @@ Attendees will leave with working queries, scoring logic, and practical steps to
 *11:20–12:20 · 1-hour talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<span style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/placeholder.svg" alt="Abdeslam Bella" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Abdeslam Bella</span><span style="font-size:0.875rem; opacity:0.75;">Akamai</span></span></span>
+<a href="https://www.linkedin.com/in/abdeslam-bella-25b9ab101/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/abdeslam-bella.webp" alt="Abdeslam Bella" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Abdeslam Bella</span><span style="font-size:0.875rem; opacity:0.75;">Akamai</span></span></a>
 </div>
 
 <details>
