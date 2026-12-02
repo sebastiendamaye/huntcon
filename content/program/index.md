@@ -243,7 +243,7 @@ Attendees leave with a repeatable workflow: capture, visualize, hypothesize, cod
 *11:40–12:10 · 30-minute talk*
 
 <div class="not-prose" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; margin:0.75rem 0;">
-<span style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/placeholder.svg" alt="Duy Phuc Pham" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Duy Phuc Pham</span><span style="font-size:0.875rem; opacity:0.75;">Trellix</span></span></span>
+<a href="https://www.linkedin.com/in/phd-phuc/" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;"><img src="/images/speakers/duy-phuc-pham.webp" alt="Duy Phuc Pham" width="72" height="72" loading="lazy" class="nozoom" style="width:72px; height:72px; border-radius:9999px; object-fit:cover; margin:0;"><span style="display:flex; flex-direction:column; line-height:1.3;"><span style="font-weight:600;">Duy Phuc Pham</span><span style="font-size:0.875rem; opacity:0.75;">Trellix</span></span></a>
 </div>
 
 <details>
